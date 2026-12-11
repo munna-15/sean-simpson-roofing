@@ -62,7 +62,8 @@ const social: Array<{
 export const site = {
   /* ---------- Brand ---------- */
   businessName: "Sean Simpson Roofing & Restoration",
-  tagline: "Setting the Standard in Texas Roofing — Full Tear-Offs, Zero Shortcuts.",
+  tagline:
+    "Setting the Standard in Texas Roofing — Full Tear-Offs, Zero Shortcuts.",
   logoText: {
     first: "SEAN",
     second: "SIMPSON",
@@ -327,7 +328,7 @@ export const site = {
   projectsIntro: {
     eyebrow: "Roof transformations",
     title: "See the difference a complete roof transformation can make.",
-    sub: "Explore the before-and-after showcase. Replace demo imagery with Sean Simpson's verified project photos before presenting it as completed client work.",
+    sub: "Explore the before-and-after roofing transformation showcase",
   },
 
   projects: [
